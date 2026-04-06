@@ -7,6 +7,10 @@ export default defineNuxtConfig({
 		'@nuxt/hints',
 		'@nuxt/scripts',
 	],
+	components: [
+		{ path: '~/components', pathPrefix: true },
+		{ path: '~/layouts', pathPrefix: false },
+	],
 	devtools: {
 		enabled: true,
 	},
