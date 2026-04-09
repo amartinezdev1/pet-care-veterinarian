@@ -2,7 +2,13 @@
 </script>
 
 <template>
-	<div class="w-full max-w-(--ui-container) mx-auto px-6">
-		<h1>Home</h1>
-	</div>
+	<main class="mt-0 lg:mt-12">
+		<CommonBanner
+			action="Get started"
+			heading="Stop doing everything. Hire the top 1% of talent on Business Plus."
+		/>
+		<CommonHero />
+		<CommonServicesCard heading="Find freelancers for every type of work" />
+		<CommonHowWorks />
+	</main>
 </template>

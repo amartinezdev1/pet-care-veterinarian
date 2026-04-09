@@ -17,6 +17,9 @@ export default defineNuxtConfig({
 	css: [
 		'@/assets/css/main.css',
 	],
+	ui: {
+		colorMode: false,
+	},
 	compatibilityDate: '2025-07-15',
 	eslint: {
 		config: {
