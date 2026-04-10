@@ -11,7 +11,7 @@
 				placeholder
 			/>
 
-			<div class="absolute inset-0 bg-black/20 z-10" />
+			<div class="absolute inset-0 bg-black/20" />
 
 			<div class="relative max-w-2xl h-full z-20 text-white flex flex-col items-start justify-end gap-6 lg:gap-0 lg:justify-between">
 				<div class="flex flex-col gap-4 lg:gap-8">

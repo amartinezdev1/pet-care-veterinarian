@@ -10,5 +10,7 @@
 		<CommonHero />
 		<CommonServicesCard heading="Find freelancers for every type of work" />
 		<CommonHowWorks />
+		<CommonFormContact class="mt-20" />
+		<CommonTestiomonials class="my-20" />
 	</main>
 </template>
